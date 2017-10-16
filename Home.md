@@ -1,1 +1,1 @@
-Welcome to the FriendHax wiki!
+Welcome to the FriendHax wiki! Not much here yet..
